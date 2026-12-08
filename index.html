@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verserv | LVI-palvelut</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#172338;background:#fff}
+header{height:80px;background:#101e32;display:flex;align-items:center;justify-content:space-between;padding:0 8%;position:sticky;top:0;z-index:5}
+.logo{font-size:27px;font-weight:800;letter-spacing:2px;color:white}
+.logo span{color:#42a5f5}
+nav{display:flex;gap:25px}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{min-height:650px;display:flex;align-items:center;padding:80px 10%;color:white;background:linear-gradient(90deg,rgba(8,22,40,.95),rgba(8,22,40,.35)),url('https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:680px}
+.eyebrow{color:#55b4ff;font-size:13px;font-weight:bold;letter-spacing:2px;margin-bottom:22px}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.1;margin-bottom:25px}
+.hero p{font-size:18px;line-height:1.8;color:#dce5ef;margin-bottom:30px}
+.button{display:inline-block;background:#1687df;color:white;text-decoration:none;padding:16px 25px;border-radius:5px;font-weight:bold}
+section{padding:100px 9%}
+.heading{text-align:center;max-width:650px;margin:0 auto 50px}
+.heading h2{font-size:38px;margin-bottom:15px}
+.heading p{color:#718096;line-height:1.8}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:#f5f8fc;border-radius:9px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover}
+.card div{padding:27px}
+.card h3{margin-bottom:13px;font-size:21px}
+.card p{color:#718096;line-height:1.8}
+.about{background:#101e32;color:white;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about img{width:100%;height:400px;object-fit:cover;border-radius:8px}
+.about h2{font-size:38px;margin-bottom:20px}
+.about p{color:#c3cedc;line-height:1.9}
+.contact{text-align:center;background:#edf3f9}
+.contact h2{font-size:38px;margin-bottom:20px}
+.contact p{color:#718096;margin-bottom:30px;line-height:1.8}
+footer{background:#0b1728;color:#aab8ca;text-align:center;padding:35px}
+.demo{position:fixed;bottom:12px;right:12px;background:#1687df;color:white;padding:10px;border-radius:5px;font-size:11px}
+@media(max-width:750px){
+header{height:auto;min-height:75px;flex-wrap:wrap;padding:18px 5%;gap:15px}
+nav{width:100%;justify-content:space-between;gap:8px}
+nav a{font-size:12px}
+.services,.about{grid-template-columns:1fr}
+section{padding:70px 6%}
+.hero{padding:70px 7%;min-height:550px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VER<span>SERV</span></div>
+<nav>
+<a href="#home">Etusivu</a>
+<a href="#services">Palvelut</a>
+<a href="#about">Yritys</a>
+<a href="#contact">Yhteystiedot</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">LVI-PALVELUT</div>
+<h1>Toimivaa tekniikkaa. Mukavampaa asumista.</h1>
+<p>Laadukkaat LVI- ja lämpöpumppuratkaisut kodin ja kiinteistöjen tarpeisiin.</p>
+<a href="#contact" class="button">Ota yhteyttä</a>
+</div>
+</section>
+
+<section id="services">
+<div class="heading">
+<div class="eyebrow">PALVELUMME</div>
+<h2>Ratkaisut sinun tarpeisiisi</h2>
+<p>Tutustu palveluihimme ja löydä sopiva ratkaisu kotiisi.</p>
+</div>
+<div class="services">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80" alt="LVI-työ">
+<div><h3>Lämpöpumput</h3><p>Lämpöpumppuratkaisut kodin viihtyvyyden ja energiatehokkuuden parantamiseen.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=80" alt="Asennustyö">
+<div><h3>Asennustyöt</h3><p>LVI-alan asennusratkaisut erilaisiin kiinteistöjen tarpeisiin.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=900&q=80" alt="Huoltotyö">
+<div><h3>Huoltopalvelut</h3><p>Laitteiden huolto ja ylläpito niiden toiminnan tukemiseksi.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Työmaa">
+<div>
+<div class="eyebrow">MIKSI VALITA MEIDÄT?</div>
+<h2>Laatua ja toimivia ratkaisuja</h2>
+<p>Oikeanlainen LVI-ratkaisu tekee arjesta sujuvampaa ja auttaa pitämään kiinteistön tekniikan kunnossa.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="eyebrow">OTA YHTEYTTÄ</div>
+<h2>Suunnitellaan sopiva ratkaisu</h2>
+<p>Ota yhteyttä ja kysy lisää palveluista.</p>
+<a href="#home" class="button">Pyydä tarjous</a>
+</section>
+</main>
+
+<footer>
+<div class="logo">VER<span>SERV</span></div>
+<p style="margin-top:15px">© 2026 Verserv – Verkkosivudemonstratio</p>
+</footer>
+<div class="demo">DEMO – EI VIRALLINEN VERKKOSIVU</div>
+</body>
+</html>
